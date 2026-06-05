@@ -26,6 +26,8 @@ My PhD dissertation teaches the da Vinci surgical robot to **see, understand, an
 | [**sitl_ros2_cv**](https://github.com/SITL-Eng/sitl_ros2_cv) | Real-time computer vision for the da Vinci stereo endoscope — tissue segmentation, instrument keypoints, and stereo 3D reconstruction |
 | [**sitl_ros2_dvrk**](https://github.com/SITL-Eng/sitl_ros2_dvrk) | Control layer for the da Vinci Research Kit (dVRK), including the autonomous dissection behaviors |
 | [**stereo-endo-pose-vit**](https://github.com/koh43/stereo-endo-pose-vit) | Vision-Transformer instrument pose estimation from stereo endoscopic images |
+| [**sitl_ros2_pedal**](https://github.com/SITL-Eng/sitl_ros2_pedal) | Custom da Vinci pedal & electrosurgical-unit (ESU) control in ROS 2 |
+| [**sitl_ros2_interfaces**](https://github.com/SITL-Eng/sitl_ros2_interfaces) | Shared custom ROS 2 messages used across the dVRK platform |
 
 ## About
 
